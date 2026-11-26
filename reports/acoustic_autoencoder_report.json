@@ -1,0 +1,14 @@
+{
+    "model": "NumPy Acoustic Autoencoder",
+    "threshold": 0.28861103771072777,
+    "normal_audio": {
+        "status": "NORMAL",
+        "mean_error": 0.2299913816698455,
+        "anomaly_ratio": 0.003205128205128205
+    },
+    "suspicious_audio": {
+        "status": "SUSPICIOUS",
+        "mean_error": 0.9419115610659227,
+        "anomaly_ratio": 0.2564102564102564
+    }
+}

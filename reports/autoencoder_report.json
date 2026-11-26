@@ -1,0 +1,12 @@
+{
+    "model": "NumPy Autoencoder",
+    "threshold": 0.051334313941555285,
+    "normal_rf": {
+        "status": "NORMAL",
+        "mean_error": 0.03809687366277712
+    },
+    "suspicious_rf": {
+        "status": "SUSPICIOUS",
+        "mean_error": 1.1532952557352467
+    }
+}
