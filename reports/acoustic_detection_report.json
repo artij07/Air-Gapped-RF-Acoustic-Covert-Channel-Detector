@@ -3,12 +3,18 @@
         "status": "NORMAL",
         "pulse_count": 0,
         "target_frequency_hz": 1000,
-        "active_windows": 0
+        "active_windows": 0,
+        "mean_target_energy": 2.13e-06,
+        "peak_target_energy": 5.68e-06,
+        "detection_threshold": 0.0005
     },
     "suspicious_audio.wav": {
-        "status": "NORMAL",
+        "status": "SUSPICIOUS",
         "pulse_count": 2,
         "target_frequency_hz": 1000,
-        "active_windows": 43
+        "active_windows": 41,
+        "mean_target_energy": 0.00461528,
+        "peak_target_energy": 0.01893098,
+        "detection_threshold": 0.0005
     }
 }
