@@ -1,0 +1,12 @@
+{
+    "normal": {
+        "rf_status": "NORMAL",
+        "acoustic_status": "NORMAL",
+        "overall_status": "NORMAL"
+    },
+    "suspicious": {
+        "rf_status": "SUSPICIOUS",
+        "acoustic_status": "SUSPICIOUS",
+        "overall_status": "SUSPICIOUS"
+    }
+}
