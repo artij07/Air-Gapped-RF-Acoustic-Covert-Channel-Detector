@@ -1,0 +1,16 @@
+{
+    "RF Autoencoder": {
+        "normal_status": "NORMAL",
+        "suspicious_status": "SUSPICIOUS",
+        "normal_error": 0.03809687366277712,
+        "suspicious_error": 1.1532952557352467,
+        "classification_check": "PASS"
+    },
+    "Acoustic Autoencoder": {
+        "normal_status": "NORMAL",
+        "suspicious_status": "SUSPICIOUS",
+        "normal_error": 0.2299913816698455,
+        "suspicious_error": 0.9419115610659227,
+        "classification_check": "PASS"
+    }
+}
