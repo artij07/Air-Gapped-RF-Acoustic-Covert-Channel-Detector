@@ -43,6 +43,14 @@ class TestEventLogger(unittest.TestCase):
 
         self.assertIn("timestamp", record)
 
+    def test_empty_details_default(self):
+        log_event(self.logger, "Default details test")
+
+        with LOG_FILE.open("r", encoding="utf-8") as file:
+            record = json.loads(file.readlines()[-1])
+
+        self.assertEqual(record["details"], {})
+
 
 if __name__ == "__main__":
     unittest.main()
