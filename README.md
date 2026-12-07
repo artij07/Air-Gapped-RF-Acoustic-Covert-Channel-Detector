@@ -250,3 +250,8 @@ It combines signal processing, experimental anomaly detection, unified monitorin
 **Project:** AETHERHOUND  
 **Domain:** Cybersecurity | Signal Processing | Anomaly Detection  
 **Repository:** https://github.com/artij07/Air-Gapped-RF-Acoustic-Covert-Channel-Detector
+
+## Final Project Status
+
+The unified RF and acoustic detection pipeline was tested successfully using synthetic normal and suspicious datasets. Automated tests verified event logging, detection reliability, and autoencoder evaluation. The project includes an interactive Streamlit SOC dashboard, generated detection reports, spectrogram visualizations, and structured JSON event logs.
+
