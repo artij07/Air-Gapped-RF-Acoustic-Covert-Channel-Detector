@@ -1,0 +1,532 @@
+{
+  "version": 1,
+  "author": "Velxio",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-raspberry-pi-pico",
+      "id": "pico",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "potentiometer_1796653209054_mys4od7au",
+      "top": -170,
+      "left": 387,
+      "attrs": {
+        "min": 0,
+        "max": 1023,
+        "value": 978,
+        "step": 1,
+        "startDegree": -135,
+        "endDegree": 135
+      }
+    },
+    {
+      "type": "wokwi-big-sound-sensor",
+      "id": "big_sound_sensor_1796653229497_861w6gzw2",
+      "top": -48,
+      "left": 608,
+      "attrs": {
+        "led1": false,
+        "led2": false
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_1796653240502_cr6vpbm7l",
+      "top": -228,
+      "left": -56,
+      "attrs": {
+        "value": false,
+        "brightness": 1,
+        "color": "red",
+        "lightColor": null,
+        "label": "",
+        "flip": false
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_1796653246595_ai3ayjd96",
+      "top": -248,
+      "left": 75,
+      "attrs": {
+        "value": false,
+        "brightness": 1,
+        "color": "green",
+        "lightColor": null,
+        "label": "",
+        "flip": false
+      }
+    },
+    {
+      "type": "wokwi-resistor-220",
+      "id": "resistor_220_1796653301450_f6hf4c9zb",
+      "top": -97,
+      "left": -85,
+      "rotate": 90,
+      "attrs": {
+        "value": "220",
+        "power": "0.25"
+      }
+    },
+    {
+      "type": "wokwi-breadboard",
+      "id": "breadboard_1796653355295_4i6jntbg8",
+      "top": 35,
+      "left": -131,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-resistor-220",
+      "id": "resistor_220_1796653653470_av9ise7ur",
+      "top": -141,
+      "left": 41,
+      "rotate": 90,
+      "attrs": {
+        "value": "220",
+        "power": "0.25"
+      }
+    },
+    {
+      "type": "wokwi-grove-buzzer",
+      "id": "grove_buzzer_1796655308206_luekqrq63",
+      "top": -298,
+      "left": 295,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "pico:GP0",
+      "breadboard_1796653355295_4i6jntbg8:27t.b",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:GP1",
+      "breadboard_1796653355295_4i6jntbg8:26t.b",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:GND.1",
+      "breadboard_1796653355295_4i6jntbg8:25t.b",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:GP2",
+      "breadboard_1796653355295_4i6jntbg8:24t.b",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:GP3",
+      "breadboard_1796653355295_4i6jntbg8:23t.b",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:GP4",
+      "breadboard_1796653355295_4i6jntbg8:22t.b",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:GP5",
+      "breadboard_1796653355295_4i6jntbg8:21t.b",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:GND.2",
+      "breadboard_1796653355295_4i6jntbg8:20t.b",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:GP6",
+      "breadboard_1796653355295_4i6jntbg8:19t.b",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:GP7",
+      "breadboard_1796653355295_4i6jntbg8:18t.b",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:GP8",
+      "breadboard_1796653355295_4i6jntbg8:17t.b",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:GP9",
+      "breadboard_1796653355295_4i6jntbg8:16t.b",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:GND.3",
+      "breadboard_1796653355295_4i6jntbg8:15t.b",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:GP10",
+      "breadboard_1796653355295_4i6jntbg8:14t.b",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:GP11",
+      "breadboard_1796653355295_4i6jntbg8:13t.b",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:GP12",
+      "breadboard_1796653355295_4i6jntbg8:12t.b",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:GP13",
+      "breadboard_1796653355295_4i6jntbg8:11t.b",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:GND.4",
+      "breadboard_1796653355295_4i6jntbg8:10t.b",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:GP14",
+      "breadboard_1796653355295_4i6jntbg8:9t.b",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:GP15",
+      "breadboard_1796653355295_4i6jntbg8:8t.b",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:VBUS",
+      "breadboard_1796653355295_4i6jntbg8:27b.g",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:VSYS",
+      "breadboard_1796653355295_4i6jntbg8:26b.g",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:GND.8",
+      "breadboard_1796653355295_4i6jntbg8:25b.g",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:3V3_EN",
+      "breadboard_1796653355295_4i6jntbg8:24b.g",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:3V3",
+      "breadboard_1796653355295_4i6jntbg8:23b.g",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:ADC_VREF",
+      "breadboard_1796653355295_4i6jntbg8:22b.g",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:A2",
+      "breadboard_1796653355295_4i6jntbg8:21b.g",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:GND.7",
+      "breadboard_1796653355295_4i6jntbg8:20b.g",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:A1",
+      "breadboard_1796653355295_4i6jntbg8:19b.g",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:A0",
+      "breadboard_1796653355295_4i6jntbg8:18b.g",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:RUN",
+      "breadboard_1796653355295_4i6jntbg8:17b.g",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:GP22",
+      "breadboard_1796653355295_4i6jntbg8:16b.g",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:GND.6",
+      "breadboard_1796653355295_4i6jntbg8:15b.g",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:GP21",
+      "breadboard_1796653355295_4i6jntbg8:14b.g",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:GP20",
+      "breadboard_1796653355295_4i6jntbg8:13b.g",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:GP19",
+      "breadboard_1796653355295_4i6jntbg8:12b.g",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:GP18",
+      "breadboard_1796653355295_4i6jntbg8:11b.g",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:GND.5",
+      "breadboard_1796653355295_4i6jntbg8:10b.g",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:GP17",
+      "breadboard_1796653355295_4i6jntbg8:9b.g",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:GP16",
+      "breadboard_1796653355295_4i6jntbg8:8b.g",
+      "",
+      [
+        "$bb"
+      ]
+    ],
+    [
+      "pico:3V3",
+      "pico:3V3",
+      "#cc0000",
+      []
+    ],
+    [
+      "pico:3V3",
+      "breadboard_1796653355295_4i6jntbg8:bp.19",
+      "#cc0000",
+      []
+    ],
+    [
+      "pico:GND.1",
+      "breadboard_1796653355295_4i6jntbg8:tn.20",
+      "black",
+      []
+    ],
+    [
+      "pico:GP15",
+      "resistor_220_1796653301450_f6hf4c9zb:2",
+      "#22c55e",
+      []
+    ],
+    [
+      "led_1796653240502_cr6vpbm7l:A",
+      "resistor_220_1796653301450_f6hf4c9zb:1",
+      "#22c55e",
+      []
+    ],
+    [
+      "led_1796653240502_cr6vpbm7l:C",
+      "pico:GND.1",
+      "black",
+      []
+    ],
+    [
+      "pico:GP14",
+      "resistor_220_1796653653470_av9ise7ur:2",
+      "#22c55e",
+      []
+    ],
+    [
+      "led_1796653246595_ai3ayjd96:A",
+      "resistor_220_1796653653470_av9ise7ur:1",
+      "#22c55e",
+      []
+    ],
+    [
+      "led_1796653246595_ai3ayjd96:C",
+      "pico:GND.2",
+      "black",
+      []
+    ],
+    [
+      "potentiometer_1796653209054_mys4od7au:VCC",
+      "pico:3V3",
+      "#cc0000",
+      []
+    ],
+    [
+      "potentiometer_1796653209054_mys4od7au:SIG",
+      "pico:GP26",
+      "#22c55e",
+      []
+    ],
+    [
+      "potentiometer_1796653209054_mys4od7au:GND",
+      "pico:GND.4",
+      "black",
+      []
+    ],
+    [
+      "big_sound_sensor_1796653229497_861w6gzw2:VCC",
+      "pico:3V3",
+      "#cc0000",
+      []
+    ],
+    [
+      "big_sound_sensor_1796653229497_861w6gzw2:GND",
+      "pico:GND.5",
+      "black",
+      []
+    ],
+    [
+      "big_sound_sensor_1796653229497_861w6gzw2:AOUT",
+      "pico:GP27",
+      "#22c55e",
+      []
+    ],
+    [
+      "grove_buzzer_1796655308206_luekqrq63:SIG",
+      "pico:GP16",
+      "#22c55e",
+      []
+    ],
+    [
+      "grove_buzzer_1796655308206_luekqrq63:VCC",
+      "pico:3V3",
+      "#cc0000",
+      []
+    ],
+    [
+      "grove_buzzer_1796655308206_luekqrq63:GND",
+      "pico:GND.7",
+      "black",
+      []
+    ]
+  ]
+}
