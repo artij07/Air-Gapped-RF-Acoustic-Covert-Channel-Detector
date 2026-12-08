@@ -5,6 +5,7 @@
   Online Raspberry Pi Pico Simulation
 
   Active Buzzer: Seeed Grove SKU 107020000
+  Feature: RF Threshold Hysteresis
 */
 
 const int GREEN_LED = 14;
@@ -14,7 +15,12 @@ const int BUZZER = 16;
 const int RF_SENSOR = 26;
 const int SOUND_SENSOR = 27;
 
+// RF detection thresholds
 const int RF_THRESHOLD = 2500;
+const int RF_CLEAR_THRESHOLD = 2300;
+
+// RF threat state
+bool rfThreatActive = false;
 
 void setup() {
 
@@ -22,8 +28,6 @@ void setup() {
 
   pinMode(GREEN_LED, OUTPUT);
   pinMode(RED_LED, OUTPUT);
-
-  // Active buzzer uses digital signal
   pinMode(BUZZER, OUTPUT);
 
   pinMode(SOUND_SENSOR, INPUT);
@@ -39,6 +43,7 @@ void setup() {
   Serial.println("       AETHERHOUND SYSTEM");
   Serial.println("================================");
   Serial.println("RF + ACOUSTIC MONITORING ACTIVE");
+  Serial.println("RF HYSTERESIS ENABLED");
   Serial.println("Active Buzzer Initialized");
   Serial.println("--------------------------------");
 }
@@ -49,23 +54,29 @@ void loop() {
   int rfValue = analogRead(RF_SENSOR);
   int soundValue = digitalRead(SOUND_SENSOR);
 
-  // Threat analysis
-  bool rfThreat = (rfValue > RF_THRESHOLD);
+  // RF threat analysis with hysteresis
+  if (rfValue > RF_THRESHOLD) {
+    rfThreatActive = true;
+  }
+  else if (rfValue < RF_CLEAR_THRESHOLD) {
+    rfThreatActive = false;
+  }
+
+  bool rfThreat = rfThreatActive;
   bool acousticThreat = (soundValue == HIGH);
 
+  // Display sensor readings
   Serial.print("RF Signal: ");
   Serial.print(rfValue);
 
   Serial.print(" | Acoustic Signal: ");
   Serial.println(soundValue);
 
+  // Combined threat detection
   if (rfThreat || acousticThreat) {
 
-    // Threat alert
     digitalWrite(GREEN_LED, LOW);
     digitalWrite(RED_LED, HIGH);
-
-    // Active buzzer ON
     digitalWrite(BUZZER, HIGH);
 
     Serial.println("WARNING: THREAT DETECTED!");
@@ -78,14 +89,11 @@ void loop() {
       Serial.println("ACOUSTIC ANOMALY DETECTED");
     }
 
-  } 
+  }
   else {
 
-    // Normal system condition
     digitalWrite(GREEN_LED, HIGH);
     digitalWrite(RED_LED, LOW);
-
-    // Active buzzer OFF
     digitalWrite(BUZZER, LOW);
 
     Serial.println("STATUS: SYSTEM NORMAL");
